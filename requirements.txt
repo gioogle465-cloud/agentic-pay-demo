@@ -1,6 +1,7 @@
-fastapi
-uvicorn
-pydantic
+fastapi==0.115.12
+pydantic==2.11.7
+uvicorn==0.34.3
+requests
 httpx
 python-dotenv
 openai
